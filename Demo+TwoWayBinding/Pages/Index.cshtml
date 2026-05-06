@@ -1,0 +1,14 @@
+﻿@page
+@model Demo_TwoWayBinding.Pages.IndexModel
+
+<h2>Two-Way Binding Example</h2>
+
+<form method="post">
+    <div>
+        <label>Enter Student Name:</label>
+        <input type="text" asp-for="StudentName" />
+        <button type="submit">Submit</button>
+    </div>
+</form>
+<p>@Model.Message</p>
+</div>

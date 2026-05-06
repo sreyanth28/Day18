@@ -1,0 +1,32 @@
+﻿@model Student_MVC.Models.Student
+
+<h2>Course Registration Page</h2>
+
+<form asp-action="Register" method="post">
+
+    <label>Name:</label>
+    <input asp-for="Name" />
+    <span asp-validation-for="Name" style="color:red"></span>
+
+    <br /><br />
+
+    <label>Email:</label>
+    <input asp-for="Email" />
+    <span asp-validation-for="Email" style="color:red"></span>
+
+    <br /><br />
+
+    <label>Age:</label>
+    <input asp-for="Age" />
+    <span asp-validation-for="Age" style="color:red"></span>
+
+    <br /><br />
+
+    <button type="submit">Submit</button>
+
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <p style="color:green">@ViewBag.Message</p>
+}
